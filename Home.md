@@ -11,6 +11,9 @@ Mark's Magic Toolbox includes a variety of scripts, extensions, and utilities de
 ### [Health System](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Health-System)
 Learn about a class designed to manage health-related data for game characters or entities.
 
+### [WaveSystem.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/WaveSystem/WaveSystem.cs)
+Discover a script facilitating wave-based creature spawning and progression within Unity games.
+
 ## Wiki Sections - Extensions
 
 ### [Tag Manager Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Tag-Manager-Extensions)
