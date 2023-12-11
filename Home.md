@@ -11,6 +11,9 @@ Mark's Magic Toolbox includes a variety of scripts, extensions, and utilities de
 ### [Health Data Management](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Health-Data-Management)
 Learn about a class designed to manage health-related data for game characters or entities.
 
+### [Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Extensions)
+Explore all Extensions that are a part of this repository.
+
 ## License
 
 This repository is licensed under the [MIT License](https://opensource.org/license/mit/). Feel free to use, modify, and distribute the code according to the terms of the license.
