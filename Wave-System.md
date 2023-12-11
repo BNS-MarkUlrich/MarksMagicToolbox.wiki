@@ -1,7 +1,3 @@
-## Repository
-### File Link: [WaveSystem.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/WaveSystem/WaveSystem.cs)
-Discover a script facilitating wave-based creature spawning and progression within Unity games.
-
 ## Overview
 
 `WaveSystem` is a Unity C# script designed to manage wave-based spawning of creatures within a game. It facilitates wave configuration, spawning intervals, and tracks the status of creatures during gameplay.
@@ -89,3 +85,6 @@ public class GameManager : MonoBehaviour
     }
 }
 ```
+## Repository
+### File Link: [WaveSystem.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/WaveSystem/WaveSystem.cs)
+Discover a script facilitating wave-based creature spawning and progression within Unity games.
