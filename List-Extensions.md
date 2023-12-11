@@ -15,10 +15,13 @@ To use `ListExtensions` in your C# project, follow these steps:
 
 ### Methods
 
+### Methods
+
 | Method                                      | Description                                       |
 | --------------------------------------------| ------------------------------------------------- |
-| `Contains<T>()` | Checks if the `compareTarget` list includes all elements present in the `target` list. |
-| `ContainsAny<T>()` | Checks if the `compareTarget` list includes any element present in the `target` list. |
+| `Contains<T>(this IList<T> target, IList<T> compareTarget)` | Checks if the `compareTarget` list includes all elements present in the `target` list. |
+| `ContainsAny<T>(this IList<T> target, IList<T> compareTarget)` | Checks if the `compareTarget` list includes any element present in the `target` list. |
+
 
 
 ### Parameters
