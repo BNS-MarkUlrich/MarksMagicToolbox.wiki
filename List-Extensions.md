@@ -50,3 +50,6 @@ public class ListExtensionsExample : MonoBehaviour
     }
 }
 ```
+## Repository
+### [ListExtensions.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/Utils/Extensions/ListExtensions.cs)
+Explore extensions for working with lists, checking inclusion relationships, and more.
