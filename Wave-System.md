@@ -86,5 +86,5 @@ public class GameManager : MonoBehaviour
 }
 ```
 ## Repository
-### File Link: [WaveSystem.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/WaveSystem/WaveSystem.cs)
+### [WaveSystem.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/WaveSystem/WaveSystem.cs)
 Discover a script facilitating wave-based creature spawning and progression within Unity games.
