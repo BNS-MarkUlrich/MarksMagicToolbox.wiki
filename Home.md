@@ -23,7 +23,8 @@ Explore extensions for working with lists, checking inclusion relationships, and
 Discover extension methods that manipulate the transform properties of GameObjects.
 
 ## Wiki Sections - Upcoming
-[Insert GameStatemachine text here]
+### [GameStateMachine](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/GameStateMachine)
+Explore the `GameStateMachine`, a static class facilitating game state management. Transition between states, subscribe states, and handle game win/loss events effortlessly.
 
 ## License
 
