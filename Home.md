@@ -22,6 +22,6 @@ Explore extensions for working with lists, checking inclusion relationships, and
 
 ## License
 
-This repository is licensed under the [MIT License](LICENSE). Feel free to use, modify, and distribute the code according to the terms of the license.
+This repository is licensed under the [MIT License](https://opensource.org/license/mit/). Feel free to use, modify, and distribute the code according to the terms of the license.
 
 Explore the individual wiki pages linked above to dive into specific tools and utilities provided by Mark's Magic Toolbox!
