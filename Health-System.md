@@ -1,12 +1,12 @@
 ## Overview
 
-`HealthData` is a Unity C# class designed to manage health-related data for game characters or entities. It includes functionality for tracking health, handling damage, and managing related events.
+`HealthData.cs` is a Unity C# class designed to manage health-related data for game characters or entities. It includes functionality for tracking health, handling damage, and managing related events.
 
 ## Installation
 
-To use `HealthData` in your Unity project, follow these steps:
+To use `HealthData.cs` in your Unity project, follow these steps:
 
-1. Copy the `HealthData.cs` file into your Unity project's scripts directory.
+1. Import the `HealthData.cs` file into your Unity project's scripts directory with this package.
 
 ## Usage
 
@@ -63,7 +63,7 @@ public class Character : MonoBehaviour
 
 ### Implementation Details
 
-The `HealthData` class extends the `MonoBehaviour` class in Unity and includes various methods and events to handle health-related functionalities. It utilizes serialized fields to manage health and UnityEvents to trigger specific actions based on health changes and entity status.
+The `HealthData.cs` class extends the `MonoBehaviour` class in Unity and includes various methods and events to handle health-related functionalities. It utilizes serialized fields to manage health and UnityEvents to trigger specific actions based on health changes and entity status.
 
 Upon instantiation, the `InitHealth` method sets the maximum health to the initial health value provided.
 
