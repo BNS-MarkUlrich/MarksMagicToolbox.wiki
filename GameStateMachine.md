@@ -63,4 +63,4 @@ public class GameStateManager : MonoBehaviour
 
 ```
 ## Repository
-[Coming Soon]
+[Coming soon]
