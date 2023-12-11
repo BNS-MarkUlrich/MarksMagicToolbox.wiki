@@ -24,7 +24,7 @@ Discover extension methods that manipulate the transform properties of GameObjec
 
 ## Wiki Sections - Upcoming
 ### [GameStateMachine](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/GameStateMachine)
-Explore the `GameStateMachine`, a static class facilitating game state management. Transition between states, subscribe states, and handle game win/loss events effortlessly.
+Explore the `GameStateMachine`, a static class facilitating game state management. Transition between states, subscribe states, and handle game state events effortlessly.
 
 ## License
 
