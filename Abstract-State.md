@@ -31,7 +31,7 @@ To use the `State` class in your Unity project, follow these steps:
 
 This abstract class serves as a foundation for implementing specific states in a game. It manages state transitions, scene loading, and provides hooks for executing custom code upon entering or exiting states.
 
-## Example
+## Usage Example
 Let's create a sample implementation of a game state by extending the State class:
 
 ```csharp
