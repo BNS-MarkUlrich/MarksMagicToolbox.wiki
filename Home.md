@@ -8,7 +8,7 @@ Mark's Magic Toolbox includes a variety of scripts, extensions, and utilities de
 
 ## Wiki Sections - Features
 
-### [Health Data Management](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Health-Data-Management)
+### [Health System](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Health-System)
 Learn about a class designed to manage health-related data for game characters or entities.
 
 ## Wiki Sections - Extensions
