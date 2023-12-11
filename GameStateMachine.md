@@ -34,3 +34,34 @@ To use `GameStateMachine` in your Unity project, follow these steps:
 | `LoseGame()`                       | Triggers the lose game action from the WaveState.                  |
 
 This class enables state management within a game, allowing transitions between states, state checks, and triggering specific actions based on state changes.
+
+## Usage Example
+
+Now, let's demonstrate how to use these states in your game:
+```csharp
+using UnityEngine;
+
+public class GameStateManager : MonoBehaviour
+{
+    private MainMenuState mainMenuState;
+    private PlayingState playingState;
+
+    private void Start()
+    {
+        // Initialize states
+        mainMenuState = new MainMenuState();
+        playingState = new PlayingState();
+
+        // Set initial state
+        GameStateMachine.SetState(mainMenuState);
+
+        // Perform actions based on the current state
+        if (GameStateMachine.CurrentStateIs<MainMenuState>())
+        {
+            MainMenuState mainMenu = (MainMenuState)GameStateMachine.CurrentState;
+            mainMenu.PlayGame(); // Transition to the playing state
+        }
+    }
+}
+
+```
