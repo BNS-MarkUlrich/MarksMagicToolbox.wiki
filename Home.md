@@ -8,17 +8,8 @@ Mark's Magic Toolbox includes a variety of scripts, extensions, and utilities de
 
 ## Wiki Sections
 
-### [Transform Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Transform-Extensions)
-Discover extension methods that manipulate the transform properties of GameObjects.
-
-### [Tag Manager Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Tag-Manager-Extensions)
-Explore utilities for managing tags associated with game objects.
-
 ### [Health Data Management](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Health-Data-Management)
 Learn about a class designed to manage health-related data for game characters or entities.
-
-### [List Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/List-Extensions)
-Explore extensions for working with lists, checking inclusion relationships, and more.
 
 ## License
 
