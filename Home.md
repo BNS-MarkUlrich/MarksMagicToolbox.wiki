@@ -6,7 +6,7 @@ Enter the realm of Mark's Magic Toolbox repository! Within, discover an assortme
 
 Mark's Magic Toolbox includes a variety of scripts, extensions, and utilities designed to simplify common tasks in Unity game development. From transforming objects to managing tags and health data, this toolbox aims to enhance your project's capabilities and improve efficiency.
 
-## Wiki Sections
+## Features
 
 ### [Health Data Management](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Health-Data-Management)
 Learn about a class designed to manage health-related data for game characters or entities.
