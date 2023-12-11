@@ -34,7 +34,7 @@ To use `TagManagerExtensions` in your Unity project, follow these steps:
 
 ## Usage Example
 
-```cs
+```csharp
 using UnityEngine;
 using System.Collections.Generic;
 
@@ -71,3 +71,6 @@ public class TagManagerExample : MonoBehaviour
     }
 }
 ```
+## Repository
+### [TagMangerExtensions.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/Utils/Extensions/TagManagerExtentions.cs) - [TagManager.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/TagManager/TagManager.cs)
+Explore utilities for managing tags associated with game objects.
