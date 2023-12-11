@@ -36,6 +36,10 @@ To use `GameStateMachine` in your Unity project, follow these steps:
 This class enables state management within a game, allowing transitions between states, state checks, and triggering specific actions based on state changes.
 
 ## Usage Example
+Let's create a sample implementation of a game state by extending the State class:
+### [Abstract State - Usage Example](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Abstract-State#usage-example)
+
+***
 
 Now, let's demonstrate how to use these states in your game:
 ```csharp
