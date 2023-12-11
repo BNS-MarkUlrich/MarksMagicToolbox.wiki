@@ -22,6 +22,9 @@ Explore extensions for working with lists, checking inclusion relationships, and
 ### [Transform Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Transform-Extensions)
 Discover extension methods that manipulate the transform properties of GameObjects.
 
+## Wiki Sections - Upcoming
+[Insert GameStatemachine text here]
+
 ## License
 
 This repository is licensed under the [MIT License](https://opensource.org/license/mit/). Feel free to use, modify, and distribute the code according to the terms of the license.
