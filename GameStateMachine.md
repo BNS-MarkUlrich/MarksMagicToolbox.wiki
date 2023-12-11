@@ -47,17 +47,10 @@ using UnityEngine;
 
 public class GameStateManager : MonoBehaviour
 {
-    private MainMenuState mainMenuState;
-    private PlayingState playingState;
-
     private void Start()
     {
-        // Initialize states
-        mainMenuState = new MainMenuState();
-        playingState = new PlayingState();
-
         // Set initial state
-        GameStateMachine.SetState(mainMenuState);
+        GameStateMachine.SetState<MainMenuState>();
 
         // Perform actions based on the current state
         if (GameStateMachine.CurrentStateIs<MainMenuState>())
