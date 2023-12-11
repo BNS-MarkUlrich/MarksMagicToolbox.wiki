@@ -83,3 +83,4 @@ public class PlayingState : State
 }
 ```
 Now, let's demonstrate how to use these states in your game:
+### [GameStateMachine - Usage Example](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/GameStateMachine#usage-example)
