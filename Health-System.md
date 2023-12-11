@@ -70,3 +70,7 @@ Upon instantiation, the `InitHealth` method sets the maximum health to the initi
 The class handles health modifications via `AddHealth`, `TakeDamage`, `Resurrect`, `Die`, `Kill`, and `DestroySelf` methods, triggering relevant events (`onHealthChanged`, `onHealthAdded`, `onDamageTaken`, `onDie`, `onResurrected`) accordingly.
 
 By leveraging this class, game developers can seamlessly manage health-related operations for their in-game entities within the Unity environment.
+
+## Repository
+### [HealthData.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/Health/HealthData.cs)
+Learn about a class designed to manage health-related data for game characters or entities.
