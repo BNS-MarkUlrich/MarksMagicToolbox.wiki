@@ -20,10 +20,6 @@ Learn about a class designed to manage health-related data for game characters o
 ### [List Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/List-Extensions)
 Explore extensions for working with lists, checking inclusion relationships, and more.
 
-## Contributing
-
-Contributions to Mark's Magic Toolbox are welcome! If you have ideas, improvements, or additional utilities that could benefit this toolbox, feel free to contribute by submitting pull requests or suggesting enhancements.
-
 ## License
 
 This repository is licensed under the [MIT License](LICENSE). Feel free to use, modify, and distribute the code according to the terms of the license.
