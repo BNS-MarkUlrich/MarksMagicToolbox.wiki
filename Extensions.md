@@ -1,5 +1,3 @@
-# Extensions
-
 ### [Transform Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Transform-Extensions)
 Discover extension methods that manipulate the transform properties of GameObjects.
 
