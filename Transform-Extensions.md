@@ -54,5 +54,5 @@ public class TransformExtensionsExample : MonoBehaviour
 }
 ```
 ## Repository
-### [TransformExtensions.cs](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/blob/develop/Assets/Scripts/Utils/Extensions/TransformExtensions.cs)
+### [TransformExtensions.cs](Assets/Scripts/Utils/Extensions/TransformExtensions.cs)
 Discover extension methods that manipulate the transform properties of GameObjects.
