@@ -29,6 +29,8 @@ Discover extension methods that manipulate the transform properties of GameObjec
 ### [GameStateMachine](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/GameStateMachine) - [Abstract State](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Abstract-State)
 Explore the `GameStateMachine`, a system facilitating game state management. Transition between states, subscribe states, and handle game state events effortlessly.
 
+### [Singleton Instance](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Singleton-Instance)
+
 ## License
 
 This repository is licensed under the [MIT License](https://opensource.org/license/mit/). Feel free to use, modify, and distribute the code according to the terms of the license.
