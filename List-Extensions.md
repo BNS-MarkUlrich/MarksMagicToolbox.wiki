@@ -47,15 +47,11 @@ public class ListExtensionsExample : MonoBehaviour
 
         List<int> listWithout = listA.GetListWithout(listB); // Get a list without elements from listB
 
-        if (containsAll)
-        {
+        if (containsAll) 
             print("listA contains all elements in listB");
-        }
 
-        if (containsAny)
-        {
+        if (containsAny) 
             print("listB contains any element in listA");
-        }
 
         // add all elements of ListA into single string
         string listAString = string.Join(", ", listA.ToArray()); // 1, 2, 3, 4, 5, 6, 7, 8
