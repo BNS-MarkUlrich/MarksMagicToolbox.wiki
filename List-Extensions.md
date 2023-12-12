@@ -19,7 +19,7 @@ To use `ListExtensions` in your C# project, follow these steps:
 | `ContainsAny<T>(this target, compareTarget)` | Checks if the `compareTarget` list includes any element present in the `target` list. | `target`: The source list to be checked. <br> `compareTarget`: The list being compared against the source list. |
 | `GetListWithout<T>(this list, excludeParams)` | Returns a new list without the specified elements from the original list. | `list`: The original list. <br> `excludeParams`: The elements to exclude from the list. |
 | `GetListWithout<T>(this list, excludeList, excludeParams)` | Returns a new list that contains all elements from the input list, excluding elements from the `excludeList` and `excludeParams`. | `list`: The original list. <br> `excludeParams`: The elements to exclude from the list. <br> `excludeList`: The list of elements to exclude. |
-| `AddRange<T>(this list, elements)` | Adds the elements of the specified array to the end of the list. | `list`: The list to add the elements to. <br> `elements`: The elements to add to the list. |
+| `AddRange<T>(this list, elements)` | Overloads the standard `AddRange()` method. Adds the elements of the specified array to the end of the list. | `list`: The list to add the elements to. <br> `elements`: The elements to add to the list. |
 
 ### Example
 
