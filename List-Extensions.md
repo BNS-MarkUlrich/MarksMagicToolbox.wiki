@@ -13,21 +13,13 @@ To use `ListExtensions` in your C# project, follow these steps:
 
 ### Methods
 
-### Methods
+| Method                                      | Description                                       | Parameters                                     |
+| --------------------------------------------| ------------------------------------------------- | ----------------------------------------------- |
+| `Contains<T>(this IList<T> target, IList<T> compareTarget)` | Checks if the `compareTarget` list includes all elements present in the `target` list. | `target`: The source list to be checked. <br> `compareTarget`: The list being compared against the source list. |
+| `ContainsAny<T>(this IList<T> target, IList<T> compareTarget)` | Checks if the `compareTarget` list includes any element present in the `target` list. | `target`: The source list to be checked. <br> `compareTarget`: The list being compared against the source list. |
+| `GetListWithout<T>(List<T> list, params T[] excludeParams)` | Returns a new list without the specified elements from the original list. | `list`: The original list. <br> `excludeParams`: The elements to exclude from the list. |
+| `GetListWithout<T>(List<T> list, List<T> excludeList, params T[] excludeParams)` | Returns a new list that contains all elements from the input list, excluding elements from the excludeList and excludeParams. | `list`: The original list. <br> `excludeParams`: The elements to exclude from the list. <br> `excludeList`: The list of elements to exclude. |
 
-### Methods
-
-| Method                                      | Description                                       |
-| --------------------------------------------| ------------------------------------------------- |
-| `Contains<T>(this IList<T> target, IList<T> compareTarget)` | Checks if the `compareTarget` list includes all elements present in the `target` list. |
-| `ContainsAny<T>(this IList<T> target, IList<T> compareTarget)` | Checks if the `compareTarget` list includes any element present in the `target` list. |
-
-
-
-### Parameters
-
-- `target`: The source list to be checked.
-- `compareTarget`: The list being compared against the source list.
 
 ### Example
 
@@ -47,6 +39,9 @@ public class ListExtensionsExample : MonoBehaviour
 
         bool containsAny = listA.ContainsAny(listB); // Check if listA contains any element in listB
         Debug.Log("Contains any: " + containsAny); // Output: Contains any: True
+
+        List<int> listWithout = ListExtensions.GetListWithout(listA, listB); // Get a list without elements from listB
+        Debug.Log("List without: " + string.Join(", ", listWithout)); // Output: List without: 1, 3, 5
     }
 }
 ```
