@@ -16,7 +16,7 @@ Discover a script facilitating wave-based creature spawning and progression with
 
 ## Wiki Sections - Extensions
 
-### [Tag Manager Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Tag-Manager-Extensions)
+### [Tag Manager Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Tagmanager-Extensions)
 Explore utilities for managing tags associated with game objects.
 
 ### [List Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/List-Extensions)
