@@ -25,7 +25,7 @@ Explore extensions for working with lists, checking inclusion relationships, and
 ### [Transform Extensions](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Transform-Extensions)
 Discover extension methods that manipulate the transform properties of GameObjects.
 
-## Wiki Sections - Upcoming
+## Wiki Sections - Upcoming Features
 ### [GameStateMachine](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/GameStateMachine) - [Abstract State](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Abstract-State)
 Explore the `GameStateMachine`, a system facilitating game state management. Transition between states, subscribe states, and handle game state events effortlessly.
 
