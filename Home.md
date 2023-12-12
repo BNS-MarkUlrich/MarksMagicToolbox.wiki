@@ -30,7 +30,7 @@ Discover extension methods that manipulate the transform properties of GameObjec
 Explore the `GameStateMachine`, a system facilitating game state management. Transition between states, subscribe states, and handle game state events effortlessly.
 
 ### [Singleton Instance](https://github.com/BNS-MarkUlrich/MarksMagicToolbox/wiki/Singleton-Instance)
-Discover the Singleton Instance documentation providing guidance on implementing a robust singleton pattern for MonoBehaviour components in Unity. Ensure the existence of a single instance of a specified component type within your Unity scene, with efficient access and initialization methods.
+Discover the `Singleton Instance` documentation providing guidance on implementing a robust singleton pattern for MonoBehaviour components in Unity. Ensure the existence of a single instance of a specified component type within your Unity scene, with efficient access and initialization methods.
 
 ## License
 
